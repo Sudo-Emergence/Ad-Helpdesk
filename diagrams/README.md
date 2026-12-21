@@ -1,2 +1,2 @@
 # Diagrams
-![Network and architecture diagram](diagrams/network-diagram.png)
+![Network and architecture diagram](network-diagram.png)
