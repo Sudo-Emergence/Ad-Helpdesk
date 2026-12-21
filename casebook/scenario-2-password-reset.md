@@ -4,7 +4,7 @@
 |---|---|
 | **User** | Aisha Khan (HR), `akhan` |
 | **Priority** | Low |
-| **Time taken** | [add] |
+| **Time taken** | 2 min 29 s |
 
 **Symptom:** User cannot remember their password.
 
