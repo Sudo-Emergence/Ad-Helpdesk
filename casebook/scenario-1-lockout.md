@@ -4,7 +4,7 @@
 |---|---|
 | **User** | Aisha Khan (HR), `akhan` |
 | **Priority** | Medium |
-| **Time taken** | [add: from the Event ID 4740 lockout time to the 4767 unlock time] |
+| **Time taken** | 4 mins |
 
 **Symptom:** Sign-in refused with "The referenced account is currently locked out and may not be logged on to."
 
