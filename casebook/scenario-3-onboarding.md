@@ -4,7 +4,7 @@
 |---|---|
 | **User** | Jason Todd (Sales), `jtodd` |
 | **Priority** | Medium |
-| **Time taken** | [add] |
+| **Time taken** | 3 min 35 s |
 
 **Request:** New Sales starter needs a network account and the right access.
 
