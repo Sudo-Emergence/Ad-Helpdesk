@@ -1,8 +1,4 @@
 # Screenshot naming guide
-
-Drop your screenshots in this folder using these names so the links in the
-README and casebook work. Blur any password before uploading.
-
 **Setup and build**
 - `00-setup-license-error.png`: the Windows Setup license terms error
 - `01-static-ip.png`: `ipconfig /all` showing 10.0.2.15
