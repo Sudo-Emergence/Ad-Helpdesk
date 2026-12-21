@@ -1,10 +1,10 @@
 # Active Directory Help Desk Lab
 
-*[Your name] · Home lab · December 2026*
+*Arham Rentia · Home lab · December 2026*
 
 I built a small company network from scratch on a single Windows Server 2022 virtual machine: a domain controller running Active Directory and DNS, 20 users across three departments, group-based file share permissions and three Group Policy Objects. I then worked five realistic help desk tickets (account lockout, password reset, new hire, leaver, shared folder access) and documented each one.
 
-> **Honest scope note:** this is a single-VM lab. Ordinary users signed in to the domain controller so I could test policies and permissions without a second machine. A real company would never allow that.
+> **note:** this is a single-VM lab. Ordinary users signed in to the domain controller so I could test policies and permissions without a second machine. A real company would never allow that.
 
 ## Architecture
 
@@ -67,9 +67,9 @@ corp.local
 
 | # | Ticket | Root cause | Time |
 |---|---|---|---|
-| 1 | [Locked-out account](casebook/scenario-1-lockout.md) | 5 failed attempts hit the lockout policy | [add] |
-| 2 | [Forgotten password](casebook/scenario-2-password-reset.md) | Forgotten password (plus a missed force-change flag) | [add] |
-| 3 | [New hire onboarding](casebook/scenario-3-onboarding.md) | Planned request | [add] |
+| 1 | [Locked-out account](casebook/scenario-1-lockout.md) | 5 failed attempts hit the lockout policy | 4 mins  |
+| 2 | [Forgotten password](casebook/scenario-2-password-reset.md) | Forgotten password (plus a missed force-change flag) | 2 min 29 s |
+| 3 | [New hire onboarding](casebook/scenario-3-onboarding.md) | Planned request | 3 min 35 s |
 | 4 | [Employee leaves](casebook/scenario-4-offboarding.md) | Planned request | 2 min 35 s |
 | 5 | [Can't open the shared folder](casebook/scenario-5-share-access.md) | User missing from the HR security group | about 4 min |
 
