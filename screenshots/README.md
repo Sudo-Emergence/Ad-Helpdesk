@@ -1,4 +1,4 @@
-# Screenshot naming guide
+# Screenshot index
 **Setup and build**
 - `00-setup-license-error.png`: the Windows Setup license terms error
 - `01-static-ip.png`: `ipconfig /all` showing 10.0.2.15
